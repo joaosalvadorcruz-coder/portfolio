@@ -1,0 +1,1348 @@
+<!DOCTYPE html>
+<html lang="pt-AO" class="scroll-smooth dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>João Salvador | Especialista em IA &amp; Programador</title>
+    <meta name="description" content="Portfólio técnico de João Salvador — Especialista em Inteligência Artificial e Programador na startup X-soft. Luanda, Angola.">
+    
+    <!-- Google Fonts: Plus Jakarta Sans, Inter & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        obsidian: {
+                            950: '#05080F',
+                            900: '#0B1120',
+                            850: '#0F172A',
+                            800: '#1E293B',
+                            700: '#334155',
+                        },
+                        ai: {
+                            cyan: '#06B6D4',
+                            cyanGlow: '#22D3EE',
+                            violet: '#8B5CF6',
+                            violetGlow: '#A78BFA',
+                            emerald: '#10B981',
+                        }
+                    },
+                    animation: {
+                        'pulse-slow': 'pulse 5s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'float': 'float 6s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-8px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Arquitetura Visual AI Engineer & Software Developer */
+        body {
+            background-color: #05080F;
+            color: #F8FAFC;
+            overflow-x: hidden;
+        }
+        .neural-grid {
+            background-size: 40px 40px;
+            background-image: 
+                linear-gradient(to right, rgba(6, 182, 212, 0.04) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(139, 92, 246, 0.04) 1px, transparent 1px);
+        }
+        .glass-surface {
+            background: rgba(15, 23, 42, 0.78);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid #1E293B;
+            transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+        }
+        .glass-surface:hover {
+            border-color: rgba(6, 182, 212, 0.45);
+            box-shadow: 0 12px 36px -12px rgba(6, 182, 212, 0.2);
+        }
+        .gradient-ai-text {
+            background: linear-gradient(135deg, #22D3EE 0%, #8B5CF6 55%, #38BDF8 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .gradient-ai-border {
+            position: relative;
+            background: #0B1120;
+            border-radius: 1.125rem;
+        }
+        .gradient-ai-border::before {
+            content: "";
+            position: absolute;
+            inset: -1px;
+            border-radius: 1.18rem;
+            padding: 1px;
+            background: linear-gradient(135deg, rgba(6, 182, 212, 0.65), rgba(139, 92, 246, 0.65), rgba(16, 185, 129, 0.35));
+            -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+            -webkit-mask-composite: xor;
+            mask-composite: exclude;
+            pointer-events: none;
+        }
+        .nav-link.active-nav {
+            color: #22D3EE;
+        }
+        /* Scrollbar personalizada */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #05080F;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #1E293B;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #06B6D4;
+        }
+    </style>
+</head>
+<body class="neural-grid antialiased selection:bg-ai-cyan selection:text-obsidian-950">
+
+    <!-- Iluminação Ambiental Sutil -->
+    <div class="fixed inset-0 pointer-events-none overflow-hidden z-0">
+        <div class="absolute -top-44 -left-44 w-[28rem] h-[28rem] bg-ai-cyan/15 rounded-full blur-[130px] animate-pulse-slow"></div>
+        <div class="absolute top-1/3 -right-44 w-[28rem] h-[28rem] bg-ai-violet/15 rounded-full blur-[130px] animate-pulse-slow"></div>
+        <div class="absolute -bottom-32 left-1/3 w-[26rem] h-[26rem] bg-ai-emerald/10 rounded-full blur-[130px]"></div>
+    </div>
+
+    <!-- Barra de Navegação Fixa (Glassmorphism + Scroll Spy) -->
+    <header class="sticky top-0 z-40 glass-surface border-b border-obsidian-800/90">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 sm:h-20">
+                <!-- Identidade -->
+                <a href="#inicio" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-ai-cyan to-ai-violet flex items-center justify-center font-mono font-bold text-obsidian-950 shadow-lg shadow-ai-cyan/20 group-hover:scale-105 transition-transform">
+                        JS
+                    </div>
+                    <div>
+                        <span class="font-display font-bold text-base sm:text-lg tracking-tight text-white block leading-none">João Salvador</span>
+                        <span class="text-xs font-mono text-ai-cyan">AI Specialist &amp; Dev • X-soft</span>
+                    </div>
+                </a>
+
+                <!-- Links Desktop -->
+                <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-300" id="desktop-nav">
+                    <a href="#stack" class="nav-link hover:text-ai-cyan transition-colors">Stack IA &amp; Dev</a>
+                    <a href="#projetos" class="nav-link hover:text-ai-cyan transition-colors">Projetos</a>
+                    <a href="#experiencia" class="nav-link hover:text-ai-cyan transition-colors">Experiência &amp; Startup</a>
+                    <a href="#credenciais" class="nav-link hover:text-ai-cyan transition-colors">Certificações</a>
+                    <a href="#sandbox" class="nav-link hover:text-ai-cyan transition-colors flex items-center gap-1.5">
+                        <span class="w-2 h-2 rounded-full bg-ai-emerald animate-ping"></span>
+                        AI Sandbox
+                    </a>
+                </nav>
+
+                <!-- CTA Header & Menu Mobile -->
+                <div class="flex items-center gap-3">
+                    <a href="#contacto" class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-ai-cyan to-ai-violet hover:opacity-95 text-obsidian-950 font-bold text-xs sm:text-sm shadow-lg shadow-ai-cyan/20 transition-all">
+                        <i class="fa-solid fa-terminal"></i>
+                        <span>Contactar Dev</span>
+                    </a>
+                    <button id="mobile-menu-btn" aria-label="Abrir Menu" class="md:hidden p-2.5 rounded-xl bg-obsidian-850 border border-obsidian-800 text-slate-200 hover:text-ai-cyan transition-colors">
+                        <i class="fa-solid fa-bars text-lg"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Menu Mobile -->
+        <div id="mobile-menu" class="hidden md:hidden bg-obsidian-900/95 backdrop-blur-xl border-b border-obsidian-800 px-4 pt-3 pb-5 space-y-2">
+            <a href="#stack" class="block px-3.5 py-2.5 rounded-xl text-slate-200 hover:bg-obsidian-850 hover:text-ai-cyan font-medium">Stack IA &amp; Dev</a>
+            <a href="#projetos" class="block px-3.5 py-2.5 rounded-xl text-slate-200 hover:bg-obsidian-850 hover:text-ai-cyan font-medium">Projetos Estratégicos</a>
+            <a href="#experiencia" class="block px-3.5 py-2.5 rounded-xl text-slate-200 hover:bg-obsidian-850 hover:text-ai-cyan font-medium">Experiência (X-soft &amp; ABT)</a>
+            <a href="#credenciais" class="block px-3.5 py-2.5 rounded-xl text-slate-200 hover:bg-obsidian-850 hover:text-ai-cyan font-medium">Certificações &amp; Bolsa Google</a>
+            <a href="#sandbox" class="block px-3.5 py-2.5 rounded-xl text-ai-cyan hover:bg-obsidian-850 font-medium">AI &amp; Prompt Sandbox</a>
+            <a href="#contacto" class="block px-3.5 py-2.5 rounded-xl bg-gradient-to-r from-ai-cyan to-ai-violet text-obsidian-950 text-center font-bold mt-2">
+                Iniciar Contacto
+            </a>
+        </div>
+    </header>
+
+    <main class="relative z-10">
+
+        <!-- 1. HERO SECTION -->
+        <section id="inicio" class="pt-12 pb-20 sm:pt-20 sm:pb-28 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Coluna Esquerda: Apresentação & Proposta de Valor -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="flex flex-wrap items-center gap-2.5">
+                        <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-mono font-semibold bg-ai-cyan/10 border border-ai-cyan/35 text-ai-cyanGlow">
+                            <span class="w-2 h-2 rounded-full bg-ai-emerald animate-pulse"></span>
+                            AI SPECIALIST &amp; SOFTWARE DEVELOPER • LUANDA, ANGOLA
+                        </span>
+                        <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-mono font-medium bg-ai-violet/15 border border-ai-violet/35 text-ai-violetGlow">
+                            <i class="fa-brands fa-google"></i>
+                            Google AI Scholar 2025
+                        </span>
+                    </div>
+
+                    <div class="space-y-3">
+                        <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-[1.08]">
+                            João <span class="gradient-ai-text">Salvador</span>
+                        </h1>
+                        <p class="font-display text-xl sm:text-2xl font-bold text-slate-200">
+                            Engenheiro de IA &amp; Programador Full-Stack
+                        </p>
+                    </div>
+
+                    <p class="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl">
+                        Programador na startup tecnológica <strong class="text-white">X-soft</strong> e fundador da <strong class="text-white">Academy of Business Technology (ABT)</strong>. Especialista em arquiteturas de <strong class="text-ai-cyanGlow">Inteligência Artificial Generativa</strong>, <strong class="text-ai-violetGlow">Engenharia de Prompt</strong>, Visão Computacional e desenvolvimento acelerado de aplicações web e mobile prontas para escalar em Angola.
+                    </p>
+
+                    <!-- CTAs Principais -->
+                    <div class="flex flex-wrap items-center gap-4 pt-2">
+                        <a href="#projetos" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-xl bg-gradient-to-r from-ai-cyan to-ai-violet text-obsidian-950 font-bold text-sm sm:text-base shadow-xl shadow-ai-cyan/20 hover:scale-[1.02] transition-all">
+                            <i class="fa-solid fa-layer-group"></i>
+                            Explorar Projetos
+                        </a>
+                        <a href="#sandbox" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-xl glass-surface hover:bg-obsidian-850 text-white font-semibold text-sm sm:text-base transition-all">
+                            <i class="fa-solid fa-microchip text-ai-cyan"></i>
+                            Testar AI Sandbox
+                        </a>
+                    </div>
+
+                    <!-- Indicadores Técnicos -->
+                    <div class="grid grid-cols-3 gap-4 pt-6 border-t border-obsidian-800 max-w-xl">
+                        <div>
+                            <div class="text-2xl sm:text-3xl font-extrabold text-white font-mono">AI + Dev</div>
+                            <div class="text-xs sm:text-sm text-slate-400">Apps &amp; Modelos LLMs</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl sm:text-3xl font-extrabold text-ai-cyan font-mono">2025</div>
+                            <div class="text-xs sm:text-sm text-slate-400">Bolseiro Google IA</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl sm:text-3xl font-extrabold text-ai-violetGlow font-mono">&lt;48h</div>
+                            <div class="text-xs sm:text-sm text-slate-400">Prototipagem MVP</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Coluna Direita: Terminal Interativo AI Status Card -->
+                <div class="lg:col-span-5">
+                    <div class="gradient-ai-border p-6 sm:p-7 shadow-2xl animate-float">
+                        <div class="flex items-center justify-between pb-4 mb-5 border-b border-obsidian-800">
+                            <div class="flex items-center gap-2">
+                                <span class="w-3 h-3 rounded-full bg-rose-500/90"></span>
+                                <span class="w-3 h-3 rounded-full bg-amber-400/90"></span>
+                                <span class="w-3 h-3 rounded-full bg-ai-emerald"></span>
+                            </div>
+                            <span class="text-xs font-mono text-slate-400">joao_salvador.runtime.ts</span>
+                        </div>
+
+                        <div class="font-mono text-xs sm:text-sm space-y-2.5 text-slate-300">
+                            <div class="text-slate-500">// Perfil Técnico — Luanda, Angola</div>
+                            <div>
+                                <span class="text-ai-violetGlow">const</span> <span class="text-ai-cyanGlow">engineer</span> = {
+                            </div>
+                            <div class="pl-4">
+                                <span class="text-slate-400">role:</span> <span class="text-emerald-300">"AI Specialist &amp; Software Dev"</span>,
+                            </div>
+                            <div class="pl-4">
+                                <span class="text-slate-400">startup:</span> <span class="text-emerald-300">"X-soft (Apps &amp; Tech Solutions)"</span>,
+                            </div>
+                            <div class="pl-4">
+                                <span class="text-slate-400">academy:</span> <span class="text-emerald-300">"Founder @ ABT"</span>,
+                            </div>
+                            <div class="pl-4">
+                                <span class="text-slate-400">coreAI:</span> [
+                            </div>
+                            <div class="pl-8 text-amber-300">"Gemini API &amp; Virtual Labs",</div>
+                            <div class="pl-8 text-amber-300">"Prompt Engineering (FIAP)",</div>
+                            <div class="pl-8 text-amber-300">"ML Algorithms (UniAthena)",</div>
+                            <div class="pl-8 text-amber-300">"Computer Vision / OCR"</div>
+                            <div class="pl-4">],</div>
+                            <div class="pl-4">
+                                <span class="text-slate-400">agileTrack:</span> <span class="text-ai-cyan">"Google Project Management"</span>
+                            </div>
+                            <div>};</div>
+                        </div>
+
+                        <div class="mt-6 pt-4 border-t border-obsidian-800 flex items-center justify-between text-xs font-mono">
+                            <span class="inline-flex items-center gap-2 text-ai-emerald">
+                                <span class="w-2 h-2 rounded-full bg-ai-emerald animate-pulse"></span>
+                                STATUS: AVAILABLE FOR AI &amp; DEV PROJECTS
+                            </span>
+                            <span class="text-slate-400">v2026.1</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. CORE AI & DEV STACK MATRIX -->
+        <section id="stack" class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-obsidian-800/80">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+                <div>
+                    <span class="text-xs font-mono uppercase tracking-widest text-ai-cyan font-semibold">Arquitetura &amp; Engenharia</span>
+                    <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-white mt-2">Core AI &amp; Dev Stack Matrix</h2>
+                    <p class="text-slate-400 mt-2 max-w-2xl">
+                        Combinação prática entre engenharia de modelos generativos e desenvolvimento de software moderno para criar produtos digitais completos.
+                    </p>
+                </div>
+                <span class="text-xs font-mono text-ai-violetGlow bg-ai-violet/10 border border-ai-violet/30 px-3.5 py-2 rounded-xl">
+                    Clique numa camada para inspecionar
+                </span>
+            </div>
+
+            <!-- Grelha Interativa de Competências -->
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3.5 mb-6" id="stack-matrix">
+                <button data-stack="llm" class="stack-card active p-4 rounded-2xl glass-surface border-ai-cyan bg-ai-cyan/10 text-left">
+                    <div class="flex items-center justify-between mb-2">
+                        <i class="fa-solid fa-brain text-xl text-ai-cyan"></i>
+                        <span class="text-[11px] font-mono text-ai-cyanGlow">GEN-AI</span>
+                    </div>
+                    <div class="font-display font-bold text-white text-sm sm:text-base">Gemini API &amp; LLMs</div>
+                    <div class="text-xs text-slate-400 mt-1">Prompting &amp; Orquestração</div>
+                </button>
+
+                <button data-stack="apps" class="stack-card p-4 rounded-2xl glass-surface text-left">
+                    <div class="flex items-center justify-between mb-2">
+                        <i class="fa-solid fa-mobile-screen-button text-xl text-ai-violetGlow"></i>
+                        <span class="text-[11px] font-mono text-slate-400">X-SOFT</span>
+                    </div>
+                    <div class="font-display font-bold text-white text-sm sm:text-base">Web &amp; Mobile Apps</div>
+                    <div class="text-xs text-slate-400 mt-1">React, JS, Python &amp; APIs</div>
+                </button>
+
+                <button data-stack="vision" class="stack-card p-4 rounded-2xl glass-surface text-left">
+                    <div class="flex items-center justify-between mb-2">
+                        <i class="fa-solid fa-eye text-xl text-ai-emerald"></i>
+                        <span class="text-[11px] font-mono text-slate-400">CV / OCR</span>
+                    </div>
+                    <div class="font-display font-bold text-white text-sm sm:text-base">Computer Vision</div>
+                    <div class="text-xs text-slate-400 mt-1">OpenCV, Canvas &amp; Tesseract</div>
+                </button>
+
+                <button data-stack="ml" class="stack-card p-4 rounded-2xl glass-surface text-left">
+                    <div class="flex items-center justify-between mb-2">
+                        <i class="fa-solid fa-chart-network text-xl text-amber-400"></i>
+                        <span class="text-[11px] font-mono text-slate-400">DATA &amp; PM</span>
+                    </div>
+                    <div class="font-display font-bold text-white text-sm sm:text-base">ML &amp; Agile Delivery</div>
+                    <div class="text-xs text-slate-400 mt-1">Algoritmos &amp; Gestão Ágil</div>
+                </button>
+            </div>
+
+            <!-- Painel Dinâmico de Detalhe Técnico -->
+            <div class="glass-surface rounded-2xl p-6 sm:p-8 border-obsidian-800">
+                <div class="flex flex-wrap items-center justify-between gap-3 mb-3">
+                    <h3 id="stack-detail-title" class="font-display text-lg sm:text-xl font-bold text-white">
+                        Gemini API, Prompt Engineering &amp; LLM Orchestration
+                    </h3>
+                    <span id="stack-detail-badge" class="px-3 py-1 rounded-lg bg-ai-cyan/15 border border-ai-cyan/30 text-ai-cyanGlow font-mono text-xs">
+                        Gemini Virtual Labs + FIAP
+                    </span>
+                </div>
+                <p id="stack-detail-desc" class="text-sm sm:text-base text-slate-300 leading-relaxed mb-4">
+                    Arquitetura de System Prompts estruturados, saídas determinísticas em JSON Schema, raciocínio multimodal (texto, imagem e código) e integração direta da Gemini API em fluxos de atendimento, triagem e análise de dados.
+                </p>
+                <div id="stack-detail-tags" class="flex flex-wrap gap-2 font-mono text-xs text-ai-cyan">
+                    <span class="px-2.5 py-1 rounded-md bg-obsidian-900 border border-obsidian-800">Gemini API</span>
+                    <span class="px-2.5 py-1 rounded-md bg-obsidian-900 border border-obsidian-800">Chain-of-Thought</span>
+                    <span class="px-2.5 py-1 rounded-md bg-obsidian-900 border border-obsidian-800">Structured JSON</span>
+                    <span class="px-2.5 py-1 rounded-md bg-obsidian-900 border border-obsidian-800">Python SDK</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. PROJETOS ESTRATÉGICOS (SHOWCASE INTERATIVO) -->
+        <section id="projetos" class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-obsidian-800/80">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
+                <div>
+                    <span class="text-xs font-mono uppercase tracking-widest text-ai-violetGlow font-semibold">Engenharia Aplicada em Angola</span>
+                    <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-white mt-2">Projetos Estratégicos</h2>
+                    <p class="text-slate-400 mt-2 max-w-2xl">
+                        Soluções reais desenvolvidas para mobilidade, cidades inteligentes, visão computacional e gestão agrícola em Luanda e nas províncias.
+                    </p>
+                </div>
+
+                <!-- Filtros por Categoria -->
+                <div class="flex flex-wrap gap-2" id="project-filters">
+                    <button data-filter="all" class="filter-btn active px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-gradient-to-r from-ai-cyan to-ai-violet text-obsidian-950 shadow-md transition-all">
+                        Todos (4)
+                    </button>
+                    <button data-filter="ia-vision" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold glass-surface text-slate-300 hover:text-white transition-all">
+                        IA &amp; Visão Computacional
+                    </button>
+                    <button data-filter="mobilidade" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold glass-surface text-slate-300 hover:text-white transition-all">
+                        Mobilidade &amp; Apps
+                    </button>
+                    <button data-filter="agrotech" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold glass-surface text-slate-300 hover:text-white transition-all">
+                        AgroTech &amp; Dados
+                    </button>
+                </div>
+            </div>
+
+            <!-- Grelha de Projetos -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8" id="projects-grid">
+                
+                <!-- Projeto 1: Sistema ALPR (SENTINELA-AO) -->
+                <article data-category="ia-vision mobilidade" class="project-card glass-surface rounded-2xl p-6 sm:p-8 flex flex-col justify-between group">
+                    <div>
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-5">
+                            <span class="px-3 py-1 rounded-lg text-xs font-mono font-semibold bg-ai-cyan/15 text-ai-cyanGlow border border-ai-cyan/30">
+                                IA &amp; Visão Computacional
+                            </span>
+                            <span class="px-3 py-1 rounded-lg text-xs font-mono text-slate-300 bg-obsidian-900 border border-obsidian-800">
+                                ALPR • Road HUD
+                            </span>
+                        </div>
+                        <div class="flex items-center gap-3.5 mb-4">
+                            <div class="w-12 h-12 rounded-xl bg-ai-cyan/15 border border-ai-cyan/35 flex items-center justify-center text-ai-cyan text-xl">
+                                <i class="fa-solid fa-eye"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-display text-xl sm:text-2xl font-bold text-white group-hover:text-ai-cyan transition-colors">Sistema ALPR (SENTINELA-AO)</h3>
+                                <p class="text-xs font-mono text-slate-400">Reconhecimento Automático de Matrículas &amp; Telemetria</p>
+                            </div>
+                        </div>
+                        <p class="text-slate-300 text-sm sm:text-base leading-relaxed mb-5">
+                            Motor de visão computacional e OCR otimizado para o padrão de matrículas angolanas, combinando pré-processamento em Canvas/OpenCV, extração neural via Tesseract.js e painel tático HUD em tempo real.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-6 font-mono text-xs text-slate-300">
+                            <span class="px-2.5 py-1 rounded-md bg-obsidian-900 border border-obsidian-800">Tesseract.js</span>
+                            <span class="px-2.5 py-1 rounded-md bg-obsidian-900 border border-obsidian-800">OpenCV / Canvas</span>
+                            <span class="px-2.5 py-1 rounded-md bg-obsidian-900 border border-obsidian-800">Python</span>
+                            <span class="px-2.5 py-1 rounded-md bg-obsidian-900 border border-obsidian-800">Real-Time OCR</span>
+                        </div>
+                    </div>
+                    <button onclick="openProjectModal('sentinela')" class="w-full py-3.5 px-4 rounded-xl bg-obsidian-900 hover:bg-gradient-to-r hover:from-ai-cyan hover:to-ai-violet text-white hover:text-obsidian-950 text-sm font-bold border border-obsidian-800 transition-all flex items-center justify-center gap-2">
+                        <span>Inspecionar Arquitetura</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+                    </button>
+                </article>
+
+                <!-- Projeto 2: Kiela -->
+                <article data-category="ia-vision mobilidade" class="project-card glass-surface rounded-2xl p-6 sm:p-8 flex flex-col justify-between group">
+                    <div>
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-5">
+                            <span class="px-3 py-1 rounded-lg text-xs font-mono font-semibold bg-ai-emerald/15 text-emerald-300 border border-ai-emerald/30">
+                                Inteligência Urbana
+                            </span>
+                            <span class="px-3 py-1 rounded-lg text-xs font-mono text-ai-violetGlow bg-ai-violet/15 border border-ai-violet/30">
+                                <i class="fa-solid fa-award mr-1"></i>Africa Builds Tech
+                            </span>
+                        </div>
+                        <div class="flex items-center gap-3.5 mb-4">
+                            <div class="w-12 h-12 rounded-xl bg-ai-emerald/15 border border-ai-emerald/35 flex items-center justify-center text-ai-emerald text-xl">
+                                <i class="fa-solid fa-recycle"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-display text-xl sm:text-2xl font-bold text-white group-hover:text-ai-cyan transition-colors">Kiela</h3>
+                                <p class="text-xs font-mono text-slate-400">Urban Intelligence &amp; Circular Economy</p>
+                            </div>
+                        </div>
+                        <p class="text-slate-300 text-sm sm:text-base leading-relaxed mb-5">
+                            Plataforma inteligente de gestão urbana e economia circular que emprega análise multimodal com Gemini API para classificar focos de resíduos em Luanda e otimizar rotas de recolha comunitária.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-6 font-mono text-xs text-slate-300">
+                            <span class="px-2.5 py-1 rounded-md bg-obsidian-900 border border-obsidian-800">Gemini API</span>
+                            <span class="px-2.5 py-1 rounded-md bg-obsidian-900 border border-obsidian-800">Python</span>
+                            <span class="px-2.5 py-1 rounded-md bg-obsidian-900 border border-obsidian-800">Geolocalização</span>
+                            <span class="px-2.5 py-1 rounded-md bg-obsidian-900 border border-obsidian-800">Web App</span>
+                        </div>
+                    </div>
+                    <button onclick="openProjectModal('kiela')" class="w-full py-3.5 px-4 rounded-xl bg-obsidian-900 hover:bg-gradient-to-r hover:from-ai-cyan hover:to-ai-violet text-white hover:text-obsidian-950 text-sm font-bold border border-obsidian-800 transition-all flex items-center justify-center gap-2">
+                        <span>Inspecionar Arquitetura</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+                    </button>
+                </article>
+
+                <!-- Projeto 3: Vamox -->
+                <article data-category="mobilidade" class="project-card glass-surface rounded-2xl p-6 sm:p-8 flex flex-col justify-between group">
+                    <div>
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-5">
+                            <span class="px-3 py-1 rounded-lg text-xs font-mono font-semibold bg-ai-violet/15 text-ai-violetGlow border border-ai-violet/30">
+                                Mobilidade &amp; Apps
+                            </span>
+                            <span class="px-3 py-1 rounded-lg text-xs font-mono text-amber-300 bg-amber-500/15 border border-amber-500/30">
+                                <i class="fa-solid fa-trophy mr-1"></i>UNITEL GO Challenge
+                            </span>
+                        </div>
+                        <div class="flex items-center gap-3.5 mb-4">
+                            <div class="w-12 h-12 rounded-xl bg-ai-violet/15 border border-ai-violet/35 flex items-center justify-center text-ai-violetGlow text-xl">
+                                <i class="fa-solid fa-route"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-display text-xl sm:text-2xl font-bold text-white group-hover:text-ai-cyan transition-colors">Vamox</h3>
+                                <p class="text-xs font-mono text-slate-400">Aplicação de Mobilidade Interprovincial</p>
+                            </div>
+                        </div>
+                        <p class="text-slate-300 text-sm sm:text-base leading-relaxed mb-5">
+                            Aplicação digital desenhada para conectar passageiros e motoristas verificados nas rotas interprovinciais de Angola, oferecendo reservas ágeis, transparência tarifária e segurança documental.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-6 font-mono text-xs text-slate-300">
+                            <span class="px-2.5 py-1 rounded-md bg-obsidian-900 border border-obsidian-800">Mobile-First UI</span>
+                            <span class="px-2.5 py-1 rounded-md bg-obsidian-900 border border-obsidian-800">JavaScript / HTML5</span>
+                            <span class="px-2.5 py-1 rounded-md bg-obsidian-900 border border-obsidian-800">Python Backend</span>
+                            <span class="px-2.5 py-1 rounded-md bg-obsidian-900 border border-obsidian-800">Smart Matching</span>
+                        </div>
+                    </div>
+                    <button onclick="openProjectModal('vamox')" class="w-full py-3.5 px-4 rounded-xl bg-obsidian-900 hover:bg-gradient-to-r hover:from-ai-cyan hover:to-ai-violet text-white hover:text-obsidian-950 text-sm font-bold border border-obsidian-800 transition-all flex items-center justify-center gap-2">
+                        <span>Inspecionar Arquitetura</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+                    </button>
+                </article>
+
+                <!-- Projeto 4: ABT AgroDigital -->
+                <article data-category="agrotech" class="project-card glass-surface rounded-2xl p-6 sm:p-8 flex flex-col justify-between group">
+                    <div>
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-5">
+                            <span class="px-3 py-1 rounded-lg text-xs font-mono font-semibold bg-amber-500/15 text-amber-300 border border-amber-500/30">
+                                AgroTech &amp; Dados
+                            </span>
+                            <span class="px-3 py-1 rounded-lg text-xs font-mono text-slate-300 bg-obsidian-900 border border-obsidian-800">
+                                Cooperativas Rurais
+                            </span>
+                        </div>
+                        <div class="flex items-center gap-3.5 mb-4">
+                            <div class="w-12 h-12 rounded-xl bg-amber-500/15 border border-amber-400/35 flex items-center justify-center text-amber-300 text-xl">
+                                <i class="fa-solid fa-seedling"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-display text-xl sm:text-2xl font-bold text-white group-hover:text-ai-cyan transition-colors">ABT AgroDigital</h3>
+                                <p class="text-xs font-mono text-slate-400">Gestão Inteligente &amp; Rastreabilidade Agrícola</p>
+                            </div>
+                        </div>
+                        <p class="text-slate-300 text-sm sm:text-base leading-relaxed mb-5">
+                            Plataforma de gestão digital e inteligência de dados para cooperativas agrícolas angolanas, automatizando inventários de colheita, previsão de procura e ligação direta aos mercados urbanos.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-6 font-mono text-xs text-slate-300">
+                            <span class="px-2.5 py-1 rounded-md bg-obsidian-900 border border-obsidian-800">Python / Colab</span>
+                            <span class="px-2.5 py-1 rounded-md bg-obsidian-900 border border-obsidian-800">JavaScript</span>
+                            <span class="px-2.5 py-1 rounded-md bg-obsidian-900 border border-obsidian-800">AI Data Insights</span>
+                            <span class="px-2.5 py-1 rounded-md bg-obsidian-900 border border-obsidian-800">Offline-Ready</span>
+                        </div>
+                    </div>
+                    <button onclick="openProjectModal('agrodigital')" class="w-full py-3.5 px-4 rounded-xl bg-obsidian-900 hover:bg-gradient-to-r hover:from-ai-cyan hover:to-ai-violet text-white hover:text-obsidian-950 text-sm font-bold border border-obsidian-800 transition-all flex items-center justify-center gap-2">
+                        <span>Inspecionar Arquitetura</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+                    </button>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- 4. EXPERIÊNCIA & ECOSSISTEMA (X-SOFT STARTUP & ABT) -->
+        <section id="experiencia" class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-obsidian-800/80">
+            <div class="max-w-3xl mb-14">
+                <span class="text-xs font-mono uppercase tracking-widest text-ai-cyan font-semibold">Atuação Profissional</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-white mt-2">Experiência &amp; Ecossistema Tecnológico</h2>
+                <p class="text-slate-400 mt-3">
+                    Atuação híbrida entre engenharia de software em startup e liderança na capacitação em Inteligência Artificial em Luanda.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <!-- Card 1: X-soft (Startup onde trabalha como Programador) -->
+                <div class="gradient-ai-border p-7 sm:p-9 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-3 mb-6">
+                            <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-ai-cyan to-blue-600 flex items-center justify-center text-obsidian-950 text-2xl shadow-lg shadow-ai-cyan/20">
+                                <i class="fa-solid fa-code"></i>
+                            </div>
+                            <span class="px-3.5 py-1.5 rounded-full text-xs font-mono font-bold bg-ai-cyan/15 text-ai-cyanGlow border border-ai-cyan/35">
+                                Programador • Startup Tech
+                            </span>
+                        </div>
+                        <h3 class="font-display text-2xl font-bold text-white mb-1">X-soft</h3>
+                        <p class="text-xs font-mono text-ai-cyan mb-4">
+                            <i class="fa-solid fa-laptop-code mr-1.5"></i>Startup de Desenvolvimento de Apps &amp; Soluções Tecnológicas
+                        </p>
+                        <p class="text-slate-300 leading-relaxed mb-6">
+                            Atuo como <strong class="text-white">Programador</strong> na <strong class="text-white">X-soft</strong>, uma startup dedicada ao desenvolvimento de aplicações mobile, plataformas web e soluções tecnológicas sob medida. Responsável pela arquitetura de funcionalidades, integração de APIs inteligentes e entrega ágil de software escalável.
+                        </p>
+                    </div>
+                    <div class="grid grid-cols-2 gap-3 pt-5 border-t border-obsidian-800 text-xs sm:text-sm">
+                        <div class="flex items-center gap-2 text-slate-200">
+                            <i class="fa-solid fa-circle-check text-ai-cyan"></i>
+                            <span>Desenvolvimento de Apps</span>
+                        </div>
+                        <div class="flex items-center gap-2 text-slate-200">
+                            <i class="fa-solid fa-circle-check text-ai-cyan"></i>
+                            <span>Soluções Tecnológicas</span>
+                        </div>
+                        <div class="flex items-center gap-2 text-slate-200">
+                            <i class="fa-solid fa-circle-check text-ai-cyan"></i>
+                            <span>Integração de Modelos IA</span>
+                        </div>
+                        <div class="flex items-center gap-2 text-slate-200">
+                            <i class="fa-solid fa-circle-check text-ai-cyan"></i>
+                            <span>Prototipagem Rápida</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2: Academy of Business Technology (ABT) -->
+                <div class="gradient-ai-border p-7 sm:p-9 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-3 mb-6">
+                            <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-ai-violet to-purple-700 flex items-center justify-center text-white text-2xl shadow-lg shadow-ai-violet/20">
+                                <i class="fa-solid fa-graduation-cap"></i>
+                            </div>
+                            <span class="px-3.5 py-1.5 rounded-full text-xs font-mono font-bold bg-ai-violet/15 text-ai-violetGlow border border-ai-violet/35">
+                                Fundador &amp; Líder IA
+                            </span>
+                        </div>
+                        <h3 class="font-display text-2xl font-bold text-white mb-1">Academy of Business Technology (ABT)</h3>
+                        <p class="text-xs font-mono text-ai-violetGlow mb-4">
+                            <i class="fa-solid fa-map-pin mr-1.5"></i>Luanda &amp; Províncias • Educação &amp; Transformação Digital
+                        </p>
+                        <p class="text-slate-300 leading-relaxed mb-6">
+                            Fundador da <strong class="text-white">ABT</strong>, iniciativa focada na capacitação prática em Inteligência Artificial aplicada, Engenharia de Prompt e modernização digital de PMEs e cooperativas angolanas, transformando conhecimento técnico em produtividade real.
+                        </p>
+                    </div>
+                    <div class="grid grid-cols-2 gap-3 pt-5 border-t border-obsidian-800 text-xs sm:text-sm">
+                        <div class="flex items-center gap-2 text-slate-200">
+                            <i class="fa-solid fa-circle-check text-ai-violetGlow"></i>
+                            <span>Formação em IA Generativa</span>
+                        </div>
+                        <div class="flex items-center gap-2 text-slate-200">
+                            <i class="fa-solid fa-circle-check text-ai-violetGlow"></i>
+                            <span>Workshops de Prompting</span>
+                        </div>
+                        <div class="flex items-center gap-2 text-slate-200">
+                            <i class="fa-solid fa-circle-check text-ai-violetGlow"></i>
+                            <span>Digitalização Cooperativa</span>
+                        </div>
+                        <div class="flex items-center gap-2 text-slate-200">
+                            <i class="fa-solid fa-circle-check text-ai-violetGlow"></i>
+                            <span>Estratégia Digital</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. FORMAÇÃO EM IA, BOLSA GOOGLE 2025 & CERTIFICAÇÕES -->
+        <section id="credenciais" class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-obsidian-800/80">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+                <div>
+                    <span class="text-xs font-mono uppercase tracking-widest text-ai-emerald font-semibold">Credenciais Verificadas</span>
+                    <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-white mt-2">Especialização em IA &amp; Certificações</h2>
+                    <p class="text-slate-400 mt-2 max-w-2xl">
+                        Bolseiro da <strong class="text-white">Google em 2025</strong>, com treino prático nos <strong class="text-ai-cyan">Gemini Virtual Labs</strong> e certificações internacionais em Machine Learning, Engenharia de Prompt e Gestão de Projetos.
+                    </p>
+                </div>
+
+                <!-- Filtros de Certificações -->
+                <div class="flex flex-wrap gap-2" id="cert-filters">
+                    <button data-cert-filter="all" class="cert-filter-btn active px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-gradient-to-r from-ai-cyan to-ai-violet text-obsidian-950 shadow-md transition-all">
+                        Todas (6)
+                    </button>
+                    <button data-cert-filter="google-2025" class="cert-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold glass-surface text-slate-300 hover:text-white transition-all">
+                        Bolsa Google 2025
+                    </button>
+                    <button data-cert-filter="ml-prompt" class="cert-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold glass-surface text-slate-300 hover:text-white transition-all">
+                        UniAthena &amp; FIAP
+                    </button>
+                    <button data-cert-filter="em-curso" class="cert-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold glass-surface text-slate-300 hover:text-white transition-all">
+                        Em Curso
+                    </button>
+                </div>
+            </div>
+
+            <!-- Destaques Principais: Bolsa Google 2025 & Gemini Virtual Labs -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-10">
+                <div class="glass-surface rounded-2xl p-6 sm:p-7 border-l-4 border-l-ai-cyan flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span class="px-3 py-1 rounded-full text-xs font-mono font-bold bg-ai-cyan/15 text-ai-cyanGlow border border-ai-cyan/30">
+                                <i class="fa-brands fa-google mr-1.5"></i>BOLSA GOOGLE • 2025
+                            </span>
+                            <span class="text-xs font-mono text-ai-emerald font-semibold">Concluído</span>
+                        </div>
+                        <h3 class="font-display text-xl font-bold text-white mb-2">Google AI &amp; Cloud Scholarship Recipient (2025)</h3>
+                        <p class="text-slate-300 text-sm leading-relaxed">
+                            Contemplado com a bolsa de estudos da Google em 2025, concluindo trilhas certificadas de fundamentos de Inteligência Artificial, ideação estratégica e pesquisa analítica assistida por modelos generativos.
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-4 border-t border-obsidian-800 flex flex-wrap gap-2 text-xs font-mono text-ai-cyanGlow">
+                        <span class="px-2.5 py-1 rounded bg-obsidian-900">AI Fundamentals</span>
+                        <span class="px-2.5 py-1 rounded bg-obsidian-900">AI for Brainstorming</span>
+                        <span class="px-2.5 py-1 rounded bg-obsidian-900">AI for Insights &amp; Research</span>
+                    </div>
+                </div>
+
+                <div class="glass-surface rounded-2xl p-6 sm:p-7 border-l-4 border-l-ai-violet flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span class="px-3 py-1 rounded-full text-xs font-mono font-bold bg-ai-violet/15 text-ai-violetGlow border border-ai-violet/30">
+                                <i class="fa-solid fa-flask-vial mr-1.5"></i>LABORATÓRIOS VIRTUAIS
+                            </span>
+                            <span class="text-xs font-mono text-ai-cyan font-semibold">Hands-On Cloud</span>
+                        </div>
+                        <h3 class="font-display text-xl font-bold text-white mb-2">Gemini Virtual Labs (Google Cloud Skills Boost)</h3>
+                        <p class="text-slate-300 text-sm leading-relaxed">
+                            Treino prático intensivo nos laboratórios virtuais do Gemini: engenharia de prompts multimodais (texto, imagem e código), ajuste de parâmetros de inferência e integração da Gemini API em protótipos funcionais.
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-4 border-t border-obsidian-800 flex flex-wrap gap-2 text-xs font-mono text-ai-violetGlow">
+                        <span class="px-2.5 py-1 rounded bg-obsidian-900">Multimodal Prompting</span>
+                        <span class="px-2.5 py-1 rounded bg-obsidian-900">Gemini API</span>
+                        <span class="px-2.5 py-1 rounded bg-obsidian-900">Rapid Prototyping</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Grelha de Certificações (Nomes Oficiais em Inglês Corrigidos) -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5" id="certifications-grid">
+                
+                <!-- 1. Google Project Management (Em Curso) -->
+                <div data-cert-cat="em-curso" class="cert-card glass-surface rounded-2xl p-6 border-t-2 border-t-amber-400 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span class="px-2.5 py-1 rounded-md text-[11px] font-mono font-bold bg-amber-500/15 text-amber-300 border border-amber-400/30">
+                                <i class="fa-solid fa-spinner fa-spin mr-1"></i>EM CURSO
+                            </span>
+                            <span class="text-xs font-mono text-slate-400">Google</span>
+                        </div>
+                        <h4 class="font-display text-lg font-bold text-white mb-1">Google Project Management Professional Certificate</h4>
+                        <p class="text-xs font-mono text-amber-300 mb-3">Gestão de Projetos Ágeis &amp; Entrega de Software</p>
+                        <p class="text-sm text-slate-300 leading-relaxed">
+                            Formação oficial da Google em planeamento de sprints, gestão de riscos, metodologias Ágeis (Scrum/Kanban) e execução acelerada de produtos digitais.
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-obsidian-800 text-xs font-mono text-slate-400 flex justify-between">
+                        <span>Cursando atualmente</span>
+                        <span class="text-amber-300">Agile &amp; Scrum</span>
+                    </div>
+                </div>
+
+                <!-- 2. Machine Learning Algorithms — UniAthena -->
+                <div data-cert-cat="ml-prompt" class="cert-card glass-surface rounded-2xl p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span class="px-2.5 py-1 rounded-md text-[11px] font-mono font-bold bg-ai-violet/15 text-ai-violetGlow border border-ai-violet/30">
+                                CERTIFICADO
+                            </span>
+                            <span class="text-xs font-mono text-slate-400">UniAthena</span>
+                        </div>
+                        <h4 class="font-display text-lg font-bold text-white mb-1">Machine Learning Algorithms</h4>
+                        <p class="text-xs font-mono text-ai-violetGlow mb-3">Algoritmos Preditivos &amp; Aprendizagem Automática</p>
+                        <p class="text-sm text-slate-300 leading-relaxed">
+                            Domínio de algoritmos supervisionados e não supervisionados, classificação, regressão, clustering e avaliação de métricas de modelos de Machine Learning.
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-obsidian-800 text-xs font-mono text-slate-400 flex justify-between">
+                        <span>UniAthena</span>
+                        <span class="text-ai-violetGlow">ML Core</span>
+                    </div>
+                </div>
+
+                <!-- 3. Prompt Engineering — FIAP -->
+                <div data-cert-cat="ml-prompt" class="cert-card glass-surface rounded-2xl p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span class="px-2.5 py-1 rounded-md text-[11px] font-mono font-bold bg-ai-cyan/15 text-ai-cyanGlow border border-ai-cyan/30">
+                                CERTIFICADO
+                            </span>
+                            <span class="text-xs font-mono text-slate-400">FIAP</span>
+                        </div>
+                        <h4 class="font-display text-lg font-bold text-white mb-1">Prompt Engineering</h4>
+                        <p class="text-xs font-mono text-ai-cyan mb-3">Engenharia de Prompt &amp; Arquitetura de LLMs</p>
+                        <p class="text-sm text-slate-300 leading-relaxed">
+                            Estruturação avançada de instruções para Modelos de Linguagem (Chain-of-Thought, Few-Shot, System Roles e controlo de alucinações em aplicações reais).
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-obsidian-800 text-xs font-mono text-slate-400 flex justify-between">
+                        <span>FIAP</span>
+                        <span class="text-ai-cyan">LLM Control</span>
+                    </div>
+                </div>
+
+                <!-- 4. AI Fundamentals — Google (Bolsa 2025) -->
+                <div data-cert-cat="google-2025" class="cert-card glass-surface rounded-2xl p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span class="px-2.5 py-1 rounded-md text-[11px] font-mono font-bold bg-ai-emerald/15 text-emerald-300 border border-ai-emerald/30">
+                                <i class="fa-brands fa-google mr-1"></i>BOLSA 2025
+                            </span>
+                            <span class="text-xs font-mono text-slate-400">Google</span>
+                        </div>
+                        <h4 class="font-display text-lg font-bold text-white mb-1">AI Fundamentals</h4>
+                        <p class="text-xs font-mono text-emerald-300 mb-3">Fundamentos de IA &amp; Arquitetura Generativa</p>
+                        <p class="text-sm text-slate-300 leading-relaxed">
+                            Certificação oficial da Google sobre arquitetura de redes neuronais, IA generativa, governação de dados e implementação ética de sistemas inteligentes.
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-obsidian-800 text-xs font-mono text-slate-400 flex justify-between">
+                        <span>Google (2025)</span>
+                        <span class="text-emerald-300">AI Core</span>
+                    </div>
+                </div>
+
+                <!-- 5. AI for Brainstorming & Planning — Google (Bolsa 2025) -->
+                <div data-cert-cat="google-2025" class="cert-card glass-surface rounded-2xl p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span class="px-2.5 py-1 rounded-md text-[11px] font-mono font-bold bg-ai-emerald/15 text-emerald-300 border border-ai-emerald/30">
+                                <i class="fa-brands fa-google mr-1"></i>BOLSA 2025
+                            </span>
+                            <span class="text-xs font-mono text-slate-400">Google</span>
+                        </div>
+                        <h4 class="font-display text-lg font-bold text-white mb-1">AI for Brainstorming &amp; Planning</h4>
+                        <p class="text-xs font-mono text-ai-cyanGlow mb-3">Ideação Acelerada &amp; Arquitetura de Soluções</p>
+                        <p class="text-sm text-slate-300 leading-relaxed">
+                            Aplicação de IA generativa para desbloqueio criativo, definição de requisitos de produto e validação rápida de hipóteses técnicas em sprints de inovação.
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-obsidian-800 text-xs font-mono text-slate-400 flex justify-between">
+                        <span>Google (2025)</span>
+                        <span class="text-ai-cyanGlow">Ideação Ágil</span>
+                    </div>
+                </div>
+
+                <!-- 6. AI for Insights & Research — Google (Bolsa 2025) -->
+                <div data-cert-cat="google-2025" class="cert-card glass-surface rounded-2xl p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span class="px-2.5 py-1 rounded-md text-[11px] font-mono font-bold bg-ai-emerald/15 text-emerald-300 border border-ai-emerald/30">
+                                <i class="fa-brands fa-google mr-1"></i>BOLSA 2025
+                            </span>
+                            <span class="text-xs font-mono text-slate-400">Google</span>
+                        </div>
+                        <h4 class="font-display text-lg font-bold text-white mb-1">AI for Insights &amp; Research</h4>
+                        <p class="text-xs font-mono text-ai-violetGlow mb-3">Síntese Analítica &amp; Inteligência de Dados</p>
+                        <p class="text-sm text-slate-300 leading-relaxed">
+                            Extração de padrões, síntese de documentação técnica, análise competitiva e apoio à tomada de decisão orientada por dados com ferramentas de IA.
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-obsidian-800 text-xs font-mono text-slate-400 flex justify-between">
+                        <span>Google (2025)</span>
+                        <span class="text-ai-violetGlow">Data Insights</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 6. INTERACTIVE AI & PROMPT ARCHITECTURE SANDBOX -->
+        <section id="sandbox" class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-obsidian-800/80">
+            <div class="gradient-ai-border p-6 sm:p-10 shadow-2xl">
+                <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6 pb-8 border-b border-obsidian-800">
+                    <div>
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-ai-cyan/15 text-ai-cyanGlow font-mono text-xs font-semibold mb-3">
+                            <i class="fa-solid fa-microchip"></i>
+                            AI ARCHITECTURE &amp; PROMPT LAB
+                        </div>
+                        <h2 class="font-display text-2xl sm:text-4xl font-extrabold text-white">AI Architecture &amp; Prompt Lab</h2>
+                        <p class="text-slate-300 text-sm sm:text-base mt-2 max-w-2xl">
+                            Alterne entre casos de uso reais desenvolvidos em Angola e execute pipelines simulados da <strong class="text-ai-cyanGlow">Gemini API</strong> com telemetria de latência e tokens.
+                        </p>
+                    </div>
+                    <button onclick="runAISandbox()" class="shrink-0 px-6 py-4 rounded-xl bg-gradient-to-r from-ai-cyan to-ai-violet text-obsidian-950 font-bold text-sm sm:text-base shadow-lg shadow-ai-cyan/20 hover:scale-[1.02] transition-all flex items-center justify-center gap-2.5">
+                        <i class="fa-solid fa-play"></i>
+                        Executar Pipeline IA
+                    </button>
+                </div>
+
+                <!-- Controlos do Sandbox -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-5 my-8">
+                    <div class="bg-obsidian-900/95 p-5 rounded-xl border border-obsidian-800">
+                        <label for="sandbox-case" class="block text-xs font-mono uppercase text-ai-cyan mb-2">1. Caso de Uso em Produção</label>
+                        <select id="sandbox-case" onchange="runAISandbox()" class="w-full bg-obsidian-850 border border-obsidian-700 rounded-lg px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-ai-cyan">
+                            <option value="alpr">Sistema ALPR: Pipeline OCR Matrículas AO</option>
+                            <option value="kiela">Kiela AI: Classificação &amp; Roteamento de Resíduos</option>
+                            <option value="vamox">Vamox Predictor: Procura Interprovincial</option>
+                        </select>
+                    </div>
+
+                    <div class="bg-obsidian-900/95 p-5 rounded-xl border border-obsidian-800">
+                        <label for="sandbox-strategy" class="block text-xs font-mono uppercase text-ai-violetGlow mb-2">2. Estratégia de Prompting (FIAP)</label>
+                        <select id="sandbox-strategy" onchange="runAISandbox()" class="w-full bg-obsidian-850 border border-obsidian-700 rounded-lg px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-ai-violet">
+                            <option value="cot-json">Chain-of-Thought + Strict JSON Schema</option>
+                            <option value="multimodal">Multimodal Vision + Grounding</option>
+                            <option value="few-shot">Few-Shot Contextualizado (PT-AO)</option>
+                        </select>
+                    </div>
+
+                    <div class="bg-obsidian-900/95 p-5 rounded-xl border border-obsidian-800 flex flex-col justify-between">
+                        <span class="block text-xs font-mono uppercase text-ai-emerald mb-2">3. Telemetria de Inferência</span>
+                        <div class="grid grid-cols-2 gap-3 font-mono">
+                            <div class="bg-obsidian-950 p-2.5 rounded-lg border border-obsidian-800">
+                                <span class="text-[10px] text-slate-400 block">LATÊNCIA</span>
+                                <span id="telemetry-latency" class="text-sm font-bold text-ai-cyanGlow">118 ms</span>
+                            </div>
+                            <div class="bg-obsidian-950 p-2.5 rounded-lg border border-obsidian-800">
+                                <span class="text-[10px] text-slate-400 block">TOKENS</span>
+                                <span id="telemetry-tokens" class="text-sm font-bold text-ai-violetGlow">246 tok</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Painel Dividido: System Prompt vs Structured JSON Output -->
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+                    <div class="lg:col-span-6 bg-obsidian-950 rounded-xl p-5 border border-obsidian-800 font-mono text-xs sm:text-sm flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between text-slate-400 pb-3 mb-3 border-b border-obsidian-800">
+                                <span><i class="fa-solid fa-terminal text-ai-violetGlow mr-2"></i>system_instruction.prompt</span>
+                                <span class="text-[11px] text-slate-500">temp: 0.15</span>
+                            </div>
+                            <pre id="sandbox-prompt-display" class="whitespace-pre-wrap text-slate-200 leading-relaxed font-mono text-xs"></pre>
+                        </div>
+                        <div class="mt-4 pt-3 border-t border-obsidian-800 text-[11px] text-slate-400 flex justify-between">
+                            <span>Model: gemini-2.5-flash</span>
+                            <span>Role-Based Architecture</span>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-6 bg-obsidian-950 rounded-xl p-5 border border-ai-cyan/35 font-mono text-xs sm:text-sm flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between text-slate-400 pb-3 mb-3 border-b border-obsidian-800">
+                                <span><i class="fa-solid fa-code text-ai-cyan mr-2"></i>response_payload.json</span>
+                                <span id="sandbox-status-pill" class="text-ai-emerald font-semibold">● 200 OK</span>
+                            </div>
+                            <pre id="sandbox-output-display" class="whitespace-pre-wrap text-emerald-300 leading-relaxed font-mono text-xs"></pre>
+                        </div>
+                        <div class="mt-4 pt-3 border-t border-obsidian-800 text-[11px] text-ai-cyanGlow flex justify-between">
+                            <span>Schema Validated</span>
+                            <span>X-soft AI Pipeline</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. CONTACTO DIRETO (SEM ÁREA DE CÓPIA DE RESUMO) -->
+        <section id="contacto" class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-obsidian-800/80">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+                <!-- Informação de Contacto -->
+                <div class="lg:col-span-5 space-y-6">
+                    <div>
+                        <span class="text-xs font-mono uppercase tracking-widest text-ai-cyan font-semibold">Conexão Direta</span>
+                        <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-white mt-2">Vamos Construir o Futuro</h2>
+                        <p class="text-slate-400 text-sm sm:text-base mt-3 leading-relaxed">
+                            Disponível para desafios de inovação tecnológica, consultoria em Inteligência Artificial e desenvolvimento de aplicações inteligentes em Angola.
+                        </p>
+                    </div>
+
+                    <div class="glass-surface p-6 rounded-2xl space-y-5">
+                        <div class="flex items-center gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-ai-cyan/15 border border-ai-cyan/30 flex items-center justify-center text-ai-cyan shrink-0">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs font-mono text-slate-400 block">Localização</span>
+                                <span class="font-semibold text-white">Luanda, Angola</span>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-ai-violet/15 border border-ai-violet/30 flex items-center justify-center text-ai-violetGlow shrink-0">
+                                <i class="fa-solid fa-laptop-code"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs font-mono text-slate-400 block">Atuação Profissional</span>
+                                <span class="font-semibold text-white">Programador na X-soft &amp; Fundador da ABT</span>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-ai-emerald/15 border border-ai-emerald/30 flex items-center justify-center text-ai-emerald shrink-0">
+                                <i class="fa-solid fa-bolt"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs font-mono text-slate-400 block">Foco Técnico</span>
+                                <span class="font-semibold text-white">Inteligência Artificial, Apps &amp; Prototipagem Rápida</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Formulário de Contacto -->
+                <div class="lg:col-span-7">
+                    <div class="glass-surface p-6 sm:p-8 rounded-2xl">
+                        <h3 class="font-display text-xl sm:text-2xl font-bold text-white mb-2">Enviar Mensagem Direta</h3>
+                        <p class="text-slate-400 text-sm mb-6">Entre em contacto para entrevistas técnicas, projetos de software ou parcerias em IA.</p>
+
+                        <form id="contact-form" onsubmit="handleContactSubmit(event)" class="space-y-4">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="contact-name" class="block text-xs font-mono text-slate-300 mb-1.5">Nome / Organização *</label>
+                                    <input type="text" id="contact-name" required placeholder="Ex: Equipa Africell Code Fast" class="w-full px-4 py-3 rounded-xl bg-obsidian-900 border border-obsidian-800 text-white text-sm focus:outline-none focus:border-ai-cyan transition-colors">
+                                </div>
+                                <div>
+                                    <label for="contact-channel" class="block text-xs font-mono text-slate-300 mb-1.5">Email ou Telefone (+244) *</label>
+                                    <input type="text" id="contact-channel" required placeholder="Ex: contacto@empresa.ao / +244 9XX XXX XXX" class="w-full px-4 py-3 rounded-xl bg-obsidian-900 border border-obsidian-800 text-white text-sm focus:outline-none focus:border-ai-cyan transition-colors">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="contact-topic" class="block text-xs font-mono text-slate-300 mb-1.5">Assunto</label>
+                                <select id="contact-topic" class="w-full px-4 py-3 rounded-xl bg-obsidian-900 border border-obsidian-800 text-white text-sm focus:outline-none focus:border-ai-cyan transition-colors">
+                                    <option value="Desenvolvimento de App / IA (X-soft)">Desenvolvimento de App / Solução IA (X-soft)</option>
+                                    <option value="Formação & Consultoria IA (ABT)">Formação &amp; Consultoria IA (ABT)</option>
+                                    <option value="Hackathon / Desafio de Inovação">Hackathon / Desafio de Inovação</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label for="contact-msg" class="block text-xs font-mono text-slate-300 mb-1.5">Mensagem *</label>
+                                <textarea id="contact-msg" rows="4" required placeholder="Descreva o projeto, oportunidade ou convocatória..." class="w-full px-4 py-3 rounded-xl bg-obsidian-900 border border-obsidian-800 text-white text-sm focus:outline-none focus:border-ai-cyan transition-colors"></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-gradient-to-r from-ai-cyan to-ai-violet hover:opacity-95 text-obsidian-950 font-bold text-sm shadow-lg shadow-ai-cyan/20 transition-all flex items-center justify-center gap-2">
+                                <i class="fa-solid fa-paper-plane"></i>
+                                Enviar Mensagem
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer Limpo -->
+    <footer class="relative z-10 border-t border-obsidian-800 bg-obsidian-950/95 py-10 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-slate-400">
+            <div class="flex items-center gap-3">
+                <span class="font-display font-bold text-white">João Salvador</span>
+                <span>•</span>
+                <span>Luanda, Angola</span>
+            </div>
+            <div class="font-mono text-center sm:text-right text-slate-400">
+                Programador @ <span class="text-ai-cyan">X-soft</span> • Fundador @ <span class="text-ai-violetGlow">ABT</span> • Google AI Scholar 2025
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal de Arquitetura dos Projetos -->
+    <div id="project-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-obsidian-950/85 backdrop-blur-md">
+        <div class="gradient-ai-border max-w-2xl w-full max-h-[90vh] overflow-y-auto p-6 sm:p-8 shadow-2xl relative">
+            <button onclick="closeProjectModal()" aria-label="Fechar Modal" class="absolute top-5 right-5 w-9 h-9 rounded-lg bg-obsidian-850 hover:bg-ai-cyan text-slate-300 hover:text-obsidian-950 flex items-center justify-center transition-colors">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <div id="modal-badge" class="inline-block px-3 py-1 rounded-lg text-xs font-mono font-semibold bg-ai-cyan/15 text-ai-cyanGlow border border-ai-cyan/30 mb-3"></div>
+            <h3 id="modal-title" class="font-display text-2xl sm:text-3xl font-extrabold text-white mb-1"></h3>
+            <p id="modal-subtitle" class="text-sm font-mono text-ai-violetGlow mb-6"></p>
+
+            <div class="space-y-4 text-sm sm:text-base">
+                <div class="bg-obsidian-900/95 p-4 rounded-xl border border-obsidian-800">
+                    <h4 class="text-xs font-mono uppercase text-ai-cyan font-bold mb-1.5">Desafio Resolvido</h4>
+                    <p id="modal-problem" class="text-slate-300 leading-relaxed"></p>
+                </div>
+
+                <div class="bg-obsidian-900/95 p-4 rounded-xl border border-obsidian-800">
+                    <h4 class="text-xs font-mono uppercase text-ai-violetGlow font-bold mb-1.5">Arquitetura Técnica &amp; IA</h4>
+                    <p id="modal-architecture" class="text-slate-300 leading-relaxed"></p>
+                </div>
+
+                <div class="bg-obsidian-900/95 p-4 rounded-xl border border-obsidian-800">
+                    <h4 class="text-xs font-mono uppercase text-ai-emerald font-bold mb-1.5">Impacto &amp; Validação</h4>
+                    <p id="modal-impact" class="text-slate-300 leading-relaxed"></p>
+                </div>
+
+                <div>
+                    <h4 class="text-xs font-mono uppercase text-slate-400 mb-2">Tecnologias Aplicadas</h4>
+                    <div id="modal-stack" class="flex flex-wrap gap-2"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast de Feedback (Substitui alert()) -->
+    <div id="toast-notification" class="fixed bottom-5 right-5 z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none">
+        <div class="glass-surface border-ai-cyan/50 px-5 py-3.5 rounded-xl shadow-2xl flex items-center gap-3">
+            <div class="w-8 h-8 rounded-lg bg-ai-emerald/20 text-ai-emerald flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-check"></i>
+            </div>
+            <div>
+                <div id="toast-title" class="text-sm font-bold text-white">Mensagem Enviada</div>
+                <div id="toast-desc" class="text-xs text-slate-300">Contacto registado com sucesso.</div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Dados dos Projetos para o Modal
+        const projectsData = {
+            sentinela: {
+                badge: "IA & Visão Computacional • ALPR",
+                title: "Sistema ALPR (SENTINELA-AO)",
+                subtitle: "Reconhecimento Automático de Matrículas & Telemetria Viária",
+                problem: "Necessidade de soluções leves, rápidas e precisas para identificação automática de matrículas angolanas, apoio à segurança rodoviária e controlo inteligente de acessos.",
+                architecture: "Pipeline híbrido combinando pré-processamento de imagem em Canvas/OpenCV, extração ótica via Tesseract.js e validação sintática do padrão de matrículas de Angola numa interface tática HUD em tempo real.",
+                impact: "Demonstra capacidade de prototipagem ultrarrápida de visão computacional aplicável a mobilidade urbana, portagens e gestão de frotas em Angola.",
+                stack: ["Tesseract.js", "OpenCV / Canvas", "Python", "JavaScript", "Computer Vision"]
+            },
+            kiela: {
+                badge: "Inteligência Urbana • Africa Builds Tech",
+                title: "Kiela",
+                subtitle: "Urban Intelligence & Circular Economy",
+                problem: "Acumulação irregular de resíduos sólidos urbanos em Luanda e falta de coordenação eficiente entre munícipes, equipas de recolha e cooperativas de reciclagem.",
+                architecture: "Aplicação web inteligente com análise multimodal de imagens via Gemini API para triagem automática de resíduos, geolocalização de pontos críticos e otimização de rotas.",
+                impact: "Reconhecido no ecossistema Africa Builds Tech pelo impacto ambiental direto e promoção da economia circular comunitária.",
+                stack: ["Gemini API", "Python", "Geolocalização", "HTML5 / JS", "Multimodal AI"]
+            },
+            vamox: {
+                badge: "Mobilidade & Apps • UNITEL GO Challenge",
+                title: "Vamox",
+                subtitle: "Plataforma de Mobilidade Interprovincial",
+                problem: "Falta de previsibilidade, transparência tarifária e verificação documental nas deslocações interprovinciais entre Luanda e as restantes províncias de Angola.",
+                architecture: "Arquitetura mobile-first otimizada para redes móveis locais, com correspondência inteligente entre motoristas verificados e passageiros, reservas digitais e controlo de rotas.",
+                impact: "Destaque no UNITEL GO Challenge pela melhoria na experiência e segurança do transporte interprovincial.",
+                stack: ["Mobile-First UI", "JavaScript / HTML5", "Python Backend", "Smart Matching"]
+            },
+            agrodigital: {
+                badge: "AgroTech & Dados • Cooperativas Rurais",
+                title: "ABT AgroDigital",
+                subtitle: "Gestão Inteligente & Rastreabilidade Agrícola",
+                problem: "Dificuldade das cooperativas agrícolas angolanas na gestão de inventário de colheitas, rastreabilidade de lotes e acesso direto a mercados urbanos.",
+                architecture: "Sistema de gestão cooperativa com suporte offline-first, geração automática de catálogos e análise preditiva de procura baseada em técnicas de AI for Insights & Research.",
+                impact: "Implementado através da Academy of Business Technology (ABT) para impulsionar a eficiência digital no setor agrícola.",
+                stack: ["Python / Google Colab", "JavaScript", "AI Data Insights", "Offline-First"]
+            }
+        };
+
+        // Dados da Matriz Stack IA & Dev
+        const stackMatrixData = {
+            llm: {
+                title: "Gemini API, Prompt Engineering & LLM Orchestration",
+                badge: "Gemini Virtual Labs + FIAP",
+                desc: "Arquitetura de System Prompts estruturados, saídas determinísticas em JSON Schema, raciocínio multimodal (texto, imagem e código) e integração direta da Gemini API em fluxos de atendimento, triagem e análise de dados.",
+                tags: ["Gemini API", "Chain-of-Thought", "Structured JSON", "Python SDK"]
+            },
+            apps: {
+                title: "Desenvolvimento de Aplicações Web & Mobile (Startup X-soft)",
+                badge: "Full-Stack & Mobile-First",
+                desc: "Construção de aplicações responsivas, rápidas e escaláveis na startup X-soft, integrando interfaces modernas de alta usabilidade (UI/UX) com backends eficientes em Python e APIs REST.",
+                tags: ["JavaScript / TypeScript", "React & Tailwind", "Python APIs", "Mobile UX"]
+            },
+            vision: {
+                title: "Computer Vision & Real-Time OCR Pipelines",
+                badge: "Visão Computacional Aplicada",
+                desc: "Processamento de frames em tempo real, segmentação de regiões de interesse em Canvas/OpenCV e reconhecimento ótico de caracteres com Tesseract.js para automação viária e documental.",
+                tags: ["Tesseract.js", "OpenCV", "HTML5 Canvas", "Image Processing"]
+            },
+            ml: {
+                title: "Machine Learning Algorithms & Agile Product Delivery",
+                badge: "UniAthena + Google PM",
+                desc: "Modelagem preditiva, classificação e clustering aliados à gestão ágil de projetos (Google Project Management) para entregar MVPs funcionais em prazos curtos.",
+                tags: ["Machine Learning", "Data Insights", "Agile / Scrum", "Google Colab"]
+            }
+        };
+
+        // Menu Mobile Toggle
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+
+        // Scroll Spy na Barra de Navegação
+        const sections = document.querySelectorAll('section[id]');
+        const navLinks = document.querySelectorAll('.nav-link');
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 130;
+                if (window.scrollY >= sectionTop) {
+                    current = section.getAttribute('id');
+                }
+            });
+            navLinks.forEach(link => {
+                link.classList.remove('active-nav');
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('active-nav');
+                }
+            });
+        });
+
+        // Interatividade da Matriz Stack IA & Dev
+        const stackCards = document.querySelectorAll('.stack-card');
+        stackCards.forEach(card => {
+            card.addEventListener('click', () => {
+                stackCards.forEach(c => {
+                    c.classList.remove('active', 'border-ai-cyan', 'bg-ai-cyan/10');
+                });
+                card.classList.add('active', 'border-ai-cyan', 'bg-ai-cyan/10');
+
+                const key = card.getAttribute('data-stack');
+                const data = stackMatrixData[key];
+                if (data) {
+                    document.getElementById('stack-detail-title').textContent = data.title;
+                    document.getElementById('stack-detail-badge').textContent = data.badge;
+                    document.getElementById('stack-detail-desc').textContent = data.desc;
+
+                    const tagsContainer = document.getElementById('stack-detail-tags');
+                    tagsContainer.innerHTML = '';
+                    data.tags.forEach(tag => {
+                        const span = document.createElement('span');
+                        span.className = 'px-2.5 py-1 rounded-md bg-obsidian-900 border border-obsidian-800';
+                        span.textContent = tag;
+                        tagsContainer.appendChild(span);
+                    });
+                }
+            });
+        });
+
+        // Filtro de Projetos
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const projectCards = document.querySelectorAll('.project-card');
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => {
+                    b.classList.remove('active', 'bg-gradient-to-r', 'from-ai-cyan', 'to-ai-violet', 'text-obsidian-950', 'shadow-md');
+                    b.classList.add('glass-surface', 'text-slate-300');
+                });
+                btn.classList.add('active', 'bg-gradient-to-r', 'from-ai-cyan', 'to-ai-violet', 'text-obsidian-950', 'shadow-md');
+                btn.classList.remove('glass-surface', 'text-slate-300');
+
+                const filter = btn.getAttribute('data-filter');
+                projectCards.forEach(card => {
+                    const categories = card.getAttribute('data-category');
+                    card.style.display = (filter === 'all' || categories.includes(filter)) ? 'flex' : 'none';
+                });
+            });
+        });
+
+        // Filtro de Certificações
+        const certFilterBtns = document.querySelectorAll('.cert-filter-btn');
+        const certCards = document.querySelectorAll('.cert-card');
+        certFilterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                certFilterBtns.forEach(b => {
+                    b.classList.remove('active', 'bg-gradient-to-r', 'from-ai-cyan', 'to-ai-violet', 'text-obsidian-950', 'shadow-md');
+                    b.classList.add('glass-surface', 'text-slate-300');
+                });
+                btn.classList.add('active', 'bg-gradient-to-r', 'from-ai-cyan', 'to-ai-violet', 'text-obsidian-950', 'shadow-md');
+                btn.classList.remove('glass-surface', 'text-slate-300');
+
+                const filter = btn.getAttribute('data-cert-filter');
+                certCards.forEach(card => {
+                    const cat = card.getAttribute('data-cert-cat');
+                    card.style.display = (filter === 'all' || cat === filter) ? 'flex' : 'none';
+                });
+            });
+        });
+
+        // Modal de Arquitetura dos Projetos
+        const modal = document.getElementById('project-modal');
+        function openProjectModal(projectKey) {
+            const data = projectsData[projectKey];
+            if (!data) return;
+
+            document.getElementById('modal-badge').textContent = data.badge;
+            document.getElementById('modal-title').textContent = data.title;
+            document.getElementById('modal-subtitle').textContent = data.subtitle;
+            document.getElementById('modal-problem').textContent = data.problem;
+            document.getElementById('modal-architecture').textContent = data.architecture;
+            document.getElementById('modal-impact').textContent = data.impact;
+
+            const stackContainer = document.getElementById('modal-stack');
+            stackContainer.innerHTML = '';
+            data.stack.forEach(item => {
+                const span = document.createElement('span');
+                span.className = 'px-3 py-1 rounded-lg bg-obsidian-900 border border-ai-cyan/30 text-ai-cyanGlow font-mono text-xs';
+                span.textContent = item;
+                stackContainer.appendChild(span);
+            });
+
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeProjectModal() {
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            document.body.style.overflow = '';
+        }
+
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) closeProjectModal();
+        });
+
+        // Interactive AI & Prompt Architecture Sandbox
+        function runAISandbox() {
+            const usecase = document.getElementById('sandbox-case').value;
+            const strategy = document.getElementById('sandbox-strategy').value;
+
+            const scenarios = {
+                alpr: {
+                    latency: "118 ms",
+                    tokens: "246 tok",
+                    prompt: `SYSTEM_ROLE: ALPR Vision & OCR Engine (Sistema ALPR).\nSTRATEGY: ${strategy.toUpperCase()}\nINSTRUCTION: Processar frame capturado em Luanda, isolar placa de matrícula angolana (LD-XX-XX-AA), validar confiança ótica e devolver telemetria estruturada.`,
+                    output: `{\n  "pipeline": "Sistema ALPR (SENTINELA-AO)",\n  "plate_detected": "LD-74-19-HG",\n  "ocr_confidence": 0.987,\n  "region": "Luanda, AO",\n  "validation_status": "VERIFIED_PLATE_FORMAT"\n}`
+                },
+                kiela: {
+                    latency: "134 ms",
+                    tokens: "289 tok",
+                    prompt: `SYSTEM_ROLE: Kiela Urban Waste Classifier.\nSTRATEGY: ${strategy.toUpperCase()}\nINSTRUCTION: Analisar imagem georreferenciada enviada pelo cidadão, categorizar tipologia de resíduos sólidos e calcular prioridade logística para recolha.`,
+                    output: `{\n  "pipeline": "Kiela Urban Intelligence",\n  "waste_category": "Plásticos & Embalagens Recicláveis",\n  "priority_level": "HIGH",\n  "dispatch_zone": "Belas / Kilamba - Setor B",\n  "circular_reward_pts": 120\n}`
+                },
+                vamox: {
+                    latency: "109 ms",
+                    tokens: "214 tok",
+                    prompt: `SYSTEM_ROLE: Vamox Interprovincial Demand Engine.\nSTRATEGY: ${strategy.toUpperCase()}\nINSTRUCTION: Cruzar histórico de reservas e disponibilidade de motoristas verificados na rota Luanda -> Benguela e sugerir alocação ótima.`,
+                    output: `{\n  "pipeline": "Vamox Mobility Predictor",\n  "corridor": "Luanda -> Benguela",\n  "demand_index": 0.89,\n  "verified_drivers_available": 14,\n  "estimated_boarding_window": "06:30 WAT"\n}`
+                }
+            };
+
+            const current = scenarios[usecase];
+            document.getElementById('telemetry-latency').textContent = current.latency;
+            document.getElementById('telemetry-tokens').textContent = current.tokens;
+            document.getElementById('sandbox-prompt-display').textContent = current.prompt;
+            document.getElementById('sandbox-output-display').textContent = current.output;
+        }
+
+        // Toast Feedback
+        function showToast(title, desc) {
+            const toast = document.getElementById('toast-notification');
+            document.getElementById('toast-title').textContent = title;
+            document.getElementById('toast-desc').textContent = desc;
+            toast.classList.remove('translate-y-24', 'opacity-0');
+            setTimeout(() => {
+                toast.classList.add('translate-y-24', 'opacity-0');
+            }, 3500);
+        }
+
+        // Submissão de Contacto
+        function handleContactSubmit(e) {
+            e.preventDefault();
+            const name = document.getElementById('contact-name').value;
+            showToast("Mensagem Enviada!", `Obrigado, ${name}. João Salvador entrará em contacto brevemente.`);
+            e.target.reset();
+        }
+
+        // Inicialização
+        window.onload = function() {
+            runAISandbox();
+        };
+    </script>
+</body>
+</html>
